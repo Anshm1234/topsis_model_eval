@@ -1,0 +1,5 @@
+Model,BLEU,ResponseTime,ModelSize(M),Perplexity
+microsoft/DialoGPT-small,0.0,0.6289,124.44,1510.94
+distilgpt2,0.0,1.8496,81.91,39.52
+gpt2,0.0,3.271,124.44,10.32
+sshleifer/tiny-gpt2,0.0,0.1901,0.1,50263.25
